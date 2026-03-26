@@ -1,0 +1,56 @@
+{
+  "gallery1": {
+    "src": "https://images.unsplash.com/photo-1517734091392-1a0f9a46a5c3?q=80&w=800&auto=format&fit=crop",
+    "width": 800,
+    "height": 600,
+    "hint": "travel landscape"
+  },
+  "gallery2": {
+    "src": "https://images.unsplash.com/photo-1508009618933-f165b534a6fd?q=80&w=800&auto=format&fit=crop",
+    "width": 800,
+    "height": 600,
+    "hint": "travel city"
+  },
+  "gallery3": {
+    "src": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=800&auto=format&fit=crop",
+    "width": 800,
+    "height": 600,
+    "hint": "travel beach"
+  },
+  "gallery4": {
+    "src": "https://images.unsplash.com/photo-1502602898657-3e91760c0337?q=80&w=800&auto=format&fit=crop",
+    "width": 800,
+    "height": 600,
+    "hint": "travel mountains"
+  },
+  "hero": {
+    "src": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=2070&auto=format&fit=crop",
+    "width": 1920,
+    "height": 1080,
+    "hint": "travel background"
+  },
+  "homepageGallery1": {
+    "src": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=800&auto=format&fit=crop",
+    "hint": "Italy coast"
+  },
+  "homepageGallery2": {
+    "src": "https://images.unsplash.com/photo-1502602898657-3e91760c0337?q=80&w=800&auto=format&fit=crop",
+    "hint": "Paris Eiffel"
+  },
+  "homepageGallery3": {
+    "src": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=800&auto=format&fit=crop",
+    "hint": "Tokyo street"
+  },
+  "homepageGallery4": {
+    "src": "https://images.unsplash.com/photo-1508009618933-f165b534a6fd?q=80&w=800&auto=format&fit=crop",
+    "hint": "Santorini Greece"
+  },
+  "homepageGallery5": {
+    "src": "https://images.unsplash.com/photo-1517734091392-1a0f9a46a5c3?q=80&w=800&auto=format&fit=crop",
+    "hint": "Bali temple"
+  },
+  "homepageGallery6": {
+    "src": "https://images.unsplash.com/photo-1528181304800-259b08848526?q=80&w=800&auto=format&fit=crop",
+    "hint": "New York"
+  }
+}
